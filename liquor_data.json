@@ -1,0 +1,50 @@
+{
+    "Beer": [
+        { "name": "Kingfisher Premium Lager", "volume": "650ml", "price": 180.00 },
+        { "name": "Bira 91 Blonde Lager", "volume": "330ml", "price": 150.00 },
+        { "name": "Budweiser Premium Lager", "volume": "500ml", "price": 200.00 },
+        { "name": "Heineken Lager", "volume": "330ml", "price": 170.00 },
+        { "name": "Corona Extra", "volume": "355ml", "price": 280.00 }
+    ],
+    "Whiskey": [
+        { "name": "Johnnie Walker Red Label", "volume": "30ml", "price": 250.00 },
+        { "name": "Jack Daniel's Old No. 7", "volume": "30ml", "price": 350.00 },
+        { "name": "Jameson Irish Whiskey", "volume": "30ml", "price": 300.00 },
+        { "name": "Chivas Regal 12 Year Old", "volume": "30ml", "price": 450.00 },
+        { "name": "Ballantine's Finest", "volume": "30ml", "price": 280.00 }
+    ],
+    "Vodka": [
+        { "name": "Smirnoff Red Label", "volume": "30ml", "price": 200.00 },
+        { "name": "Absolut Original", "volume": "30ml", "price": 300.00 },
+        { "name": "Ketel One", "volume": "30ml", "price": 350.00 },
+        { "name": "Grey Goose", "volume": "30ml", "price": 450.00 }
+    ],
+    "Rum": [
+        { "name": "Bacardi Carta Blanca", "volume": "30ml", "price": 180.00 },
+        { "name": "Old Monk XXX Rum", "volume": "30ml", "price": 150.00 },
+        { "name": "Captain Morgan Spiced Gold", "volume": "30ml", "price": 220.00 }
+    ],
+    "Gin": [
+        { "name": "Bombay Sapphire", "volume": "30ml", "price": 280.00 },
+        { "name": "Tanqueray London Dry", "volume": "30ml", "price": 320.00 },
+        { "name": "Hendrick's Gin", "volume": "30ml", "price": 400.00 }
+    ],
+    "Tequila": [
+        { "name": "Jose Cuervo Especial Gold", "volume": "30ml", "price": 270.00 },
+        { "name": "Patrón Silver", "volume": "30ml", "price": 500.00 }
+    ],
+    "Brandy": [
+        { "name": "Mansion House French Brandy", "volume": "30ml", "price": 160.00 },
+        { "name": "Hennessy VS", "volume": "30ml", "price": 600.00 }
+    ],
+    "Wine": [
+        { "name": "Sula Chenin Blanc", "volume": "150ml", "price": 350.00 },
+        { "name": "Fratelli Sette", "volume": "150ml", "price": 450.00 },
+        { "name": "Jacob's Creek Shiraz Cabernet", "volume": "150ml", "price": 380.00 }
+    ],
+    "Non-Alcoholic": [
+        { "name": "Coca-Cola", "volume": "300ml", "price": 80.00 },
+        { "name": "Fresh Lime Soda", "volume": "300ml", "price": 120.00 },
+        { "name": "Tonic Water", "volume": "200ml", "price": 100.00 }
+    ]
+}

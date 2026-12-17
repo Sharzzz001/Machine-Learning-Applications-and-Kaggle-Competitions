@@ -275,3 +275,9 @@ S6E2/test.csv
 S6E2/submission_baseline.csv
 S6E2/submission_interactions.csv
 /Self-Projects/Catan Simulator/.catanvenv
+.aider*
+/Self-Projects/
+/sts_output/
+/output-data
+/output-videos
+/input-videos
